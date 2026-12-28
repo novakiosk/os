@@ -24,7 +24,7 @@ jobs:
       - name: Validate update helper
         run: python3 -m unittest discover -s tests -v
       - name: Build and sign daily OS image
-        uses: blue-build/github-action@c295af864f2802fc6aea227507af43d35823db81 # v1.13
+        uses: blue-build/github-action@27cfbb056d0061164c7868fa277f90d394c7e91b # v1.15.0
         with:
           recipe: recipe.yml
           cli_version: v0.9.37
